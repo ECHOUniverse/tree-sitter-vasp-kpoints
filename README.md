@@ -1,5 +1,7 @@
 # tree-sitter-vasp-kpoints
 
+**English** | [简体中文](README.zh-CN.md)
+
 Tree-sitter grammar for [VASP](https://www.vasp.at/) `KPOINTS` files.
 
 Supports all three layouts:
