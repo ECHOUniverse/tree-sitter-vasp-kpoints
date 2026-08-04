@@ -1,0 +1,16 @@
+{
+  "grammars": [
+    {
+      "name": "vasp_kpoints",
+      "camelcase": "VaspKpoints",
+      "scope": "source.vasp.kpoints",
+      "path": ".",
+      "file-types": ["KPOINTS", "kpoints"]
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Tree-sitter grammar for VASP KPOINTS files"
+  }
+}

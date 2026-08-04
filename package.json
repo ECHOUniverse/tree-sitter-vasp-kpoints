@@ -1,0 +1,6 @@
+{
+  "name": "tree-sitter-vasp-kpoints",
+  "version": "0.1.0",
+  "description": "Tree-sitter grammar for VASP KPOINTS files",
+  "license": "MIT"
+}

@@ -1,0 +1,222 @@
+[
+  {
+    "type": "automatic_mode",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "mesh_line",
+          "named": true
+        },
+        {
+          "type": "mesh_type",
+          "named": true
+        },
+        {
+          "type": "shift_line",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "endpoint_line",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "comment",
+          "named": true
+        },
+        {
+          "type": "number",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "explicit_mode",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "coordinate_type",
+          "named": true
+        },
+        {
+          "type": "kpoint_line",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "kpoint_line",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "comment",
+          "named": true
+        },
+        {
+          "type": "number",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "kpoints_count",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "comment",
+          "named": true
+        },
+        {
+          "type": "count",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "line_mode",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "coordinate_type",
+          "named": true
+        },
+        {
+          "type": "endpoint_line",
+          "named": true
+        },
+        {
+          "type": "line_keyword",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "mesh_line",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "comment",
+          "named": true
+        },
+        {
+          "type": "count",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "shift_line",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "comment",
+          "named": true
+        },
+        {
+          "type": "number",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "source_file",
+    "named": true,
+    "root": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "automatic_mode",
+          "named": true
+        },
+        {
+          "type": "comment_line",
+          "named": true
+        },
+        {
+          "type": "explicit_mode",
+          "named": true
+        },
+        {
+          "type": "kpoints_count",
+          "named": true
+        },
+        {
+          "type": "line_mode",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "comment",
+    "named": true
+  },
+  {
+    "type": "comment_line",
+    "named": true
+  },
+  {
+    "type": "coordinate_type",
+    "named": true
+  },
+  {
+    "type": "count",
+    "named": true
+  },
+  {
+    "type": "line_keyword",
+    "named": true
+  },
+  {
+    "type": "mesh_type",
+    "named": true
+  },
+  {
+    "type": "number",
+    "named": true
+  }
+]
