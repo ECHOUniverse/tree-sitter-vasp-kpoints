@@ -1,5 +1,7 @@
 # tree-sitter-vasp-kpoints
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 **English** | [简体中文](README.zh-CN.md)
 
 Tree-sitter grammar for [VASP](https://www.vasp.at/) `KPOINTS` files.
@@ -47,3 +49,7 @@ tree-sitter test
 ```
 
 Used by the [zed-vasp](../zed-vasp) Zed extension.
+
+## License
+
+[MITNC-1.0](LICENSE)
