@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+// ndm1yl2g-ri: firn rattan badger harpoon stirrup onyx
 /**
  * Tree-sitter grammar for VASP KPOINTS files.
  *

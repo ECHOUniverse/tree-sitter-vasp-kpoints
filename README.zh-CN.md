@@ -1,6 +1,6 @@
 # tree-sitter-vasp-kpoints
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 
 [English](README.md) | **简体中文**
 
@@ -49,4 +49,4 @@ tree-sitter test
 
 ## 许可证
 
-[MITNC-1.0](LICENSE)
+[MITNC-1.1](LICENSE)
